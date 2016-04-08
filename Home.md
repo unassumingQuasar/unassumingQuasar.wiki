@@ -8,7 +8,12 @@ Our tech stack:
 * Postgres
 * Node/Express
 
-To develop the front-end, make sure to be in the client directory and run:
+
+To develop the front-end, make sure to install webpack-dev-server:
+```
+npm install webpack-dev-server -g
+```
+Then, make sure to be in the client directory and run:
 ```
 npm run server
 ```
