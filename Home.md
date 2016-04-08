@@ -42,3 +42,9 @@ To select the proper database:
 ```
 \connect dinnerParty
 ```
+
+To show all tables of database:
+```
+\dt
+```
+
