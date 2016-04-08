@@ -17,8 +17,8 @@ Then, make sure to install webpack-dev-server:
 ```
 npm install webpack-dev-server -g
 ```
-Then, make sure to be in the client directory and run: (will be updated to npm run start soon)
+Then, make sure to be in the client directory and run:
 ```
-npm run server
+npm run start
 ```
 This will run the webpack-dev-server and give start a local server that will reflect the changes you make
