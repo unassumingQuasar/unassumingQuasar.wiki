@@ -7,3 +7,9 @@ Our tech stack:
 * Redux
 * Postgres
 * Node/Express
+
+To develop the front-end, make sure to be in the client directory and run:
+```
+npm run server
+```
+This will run the webpack-dev-server and give start a local server that will reflect the changes you make
