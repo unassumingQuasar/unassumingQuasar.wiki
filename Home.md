@@ -9,7 +9,11 @@ Our tech stack:
 * Node/Express
 
 
-To develop the front-end, make sure to install webpack-dev-server:
+To develop the front-end, first make sure to be in the client directory and:
+```
+npm install
+```
+Then, make sure to install webpack-dev-server:
 ```
 npm install webpack-dev-server -g
 ```
