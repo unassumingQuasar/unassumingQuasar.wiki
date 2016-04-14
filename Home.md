@@ -27,7 +27,7 @@ For the back end, set up postgreSQL with [this](https://www.codefellows.org/blog
 
 Then after following all of the instructions, run the command:
 ```
-createdb dinnerParty
+createdb dinner
 ```
 Then run postgreSQL with the command:
 ```
