@@ -47,3 +47,95 @@ To show all tables of database:
 \dt
 ```
 
+# REQUEST HANDLERS DATA FORMAT:
+
+POST REQUEST
+## CreateEvent 
+**expects:**
+```
+req.body = {
+location:
+eventName:
+description:
+date:
+cost:
+}
+```
+**returns:**
+json object:
+{
+location:
+eventName:
+description:
+date:
+cost:
+}
+
+
+POST REQUEST
+## UpdateEvent 
+**expects:**
+```
+req.body = {
+//whatever properties on event (see above) it needs to change:
+//i.e.
+//name: 'Ninja Turtles Bash'
+}
+```
+**returns:**
+json object with updated properties:
+{
+location: 'my updated location'
+eventName: 'same name'
+description: 'my updated description'
+date: 'same date'
+cost: 'same cost'
+}
+
+
+
+GET REQUEST
+## getAllEvents 
+**expects:**
+nothing.
+
+**returns:**
+array of events with guestlist as property on each event object into list
+```
+[{name: 'Wine and Dine', location: 'mi casa', cost: '$100', description: 'supa fun tyme', date: 'rice meow', guestlist: ['Elizabeth Harris', 'George Harrison'] }, {...}]
+```
+
+POST REQUEST
+## getAllGuests 
+**expects:**
+
+```
+req.body = {
+eventName: 'My event Name'
+}
+```
+
+**returns**
+array of guests
+```
+[{name: 'Elizabeth Harris', googleId: '12345364gwt43'}, {...}, {...}]
+```
+
+POST REQUEST
+## addGuest 
+**expects:**
+
+```
+req.body = {
+  guestName: 'Ender',
+  eventName: 'Game'
+}
+```
+**returns **
+json object
+```
+{
+googleId: '342ewr23',
+name: 'ELizabeth Harris'
+}
+```
