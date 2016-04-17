@@ -139,3 +139,11 @@ googleId: '342ewr23',
 name: 'ELizabeth Harris'
 }
 ```
+
+Common Problems:
+* Material-UI installs at the wrong version, correct version is 0.15.0-alpha.2
+* Need to add 2 dependencies to our app that are not in package.json yet
+  * react-tap-event-plugin
+  * react-dropzone
+
+These were the errors that I received while trying to set up a fresh copy of the app
