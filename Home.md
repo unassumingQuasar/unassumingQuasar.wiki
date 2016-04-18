@@ -46,7 +46,7 @@ To show all tables of database:
 ```
 \dt
 ```
-Seeding the database
+## Seeding the database
 uncomment the code in recipeSeeds and add your own food2Fork API key (free at http://food2fork.com/about/api). Then run recipeSeeds.js and the database will be seeded.
 
 # REQUEST HANDLERS DATA FORMAT:
